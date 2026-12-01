@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Animal Husbandry Tips</h2>
+  {% for tip in tips %}
+    <div class="card mb-3">
+      <div class="card-body">
+        <p class="card-text">{{ tip['content'] }}</p>
+        <small class="text-muted">Date: {{ tip['date'] }}</small>
+      </div>
+    </div>
+  {% endfor %}
+{% endblock %}
